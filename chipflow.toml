@@ -1,0 +1,20 @@
+[design]
+name = "chipflow-design-1757773492019"
+description = "ChipFlow design generated from configurator"
+
+[design.soc]
+class = "design:MySoC"
+
+[design.blocks]
+analog-bandgap = { enabled = true }
+analog-ldo = { enabled = true }
+analog-por = { enabled = true }
+digital-spi = { enabled = true }
+digital-sram = { enabled = true }
+digital-minerva = { enabled = true }
+digital-socid = { enabled = true }
+i2c-0 = { enabled = true }
+i2c-1 = { enabled = true }
+
+[build]
+target = "sky130"
